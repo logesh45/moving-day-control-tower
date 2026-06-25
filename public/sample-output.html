@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Moving Day Command Center Sample Output</title>
+    <style>
+      body {
+        margin: 0;
+        background: #f6f8f5;
+        color: #17212b;
+        font-family:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+      main {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 36px 20px 54px;
+      }
+      section {
+        margin-top: 18px;
+        border: 1px solid #dfe7df;
+        border-radius: 8px;
+        background: white;
+        padding: 18px;
+      }
+      h1 {
+        margin: 0;
+        font-size: 34px;
+        line-height: 1;
+      }
+      h2 {
+        margin: 0 0 10px;
+        font-size: 18px;
+      }
+      h3 {
+        margin: 14px 0 8px;
+        font-size: 15px;
+      }
+      p,
+      li {
+        line-height: 1.5;
+      }
+      .summary {
+        color: #68727d;
+        margin: 8px 0 0;
+      }
+      .readiness {
+        display: grid;
+        grid-template-columns: 120px 1fr;
+        gap: 16px;
+        align-items: center;
+        background: #eef5ef;
+      }
+      .score {
+        color: #16324f;
+        font-size: 44px;
+        font-weight: 900;
+      }
+      .badge {
+        display: inline-block;
+        border-radius: 999px;
+        background: #fff5ea;
+        color: #8d5514;
+        padding: 5px 10px;
+        font-size: 12px;
+        font-weight: 900;
+      }
+      @media (max-width: 560px) {
+        .readiness {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Moving Day Command Center</h1>
+      <p class="summary">Sample exported artifact generated from messy move notes.</p>
+
+      <section>
+        <h2>Move</h2>
+        <ul>
+          <li>Date: June 27</li>
+          <li>From: 482 Oak St Apt 3B</li>
+          <li>To: 91 Harbor Ave Unit 2</li>
+        </ul>
+      </section>
+
+      <section class="readiness">
+        <div>
+          <div class="badge">Readiness</div>
+          <div class="score">65%</div>
+        </div>
+        <p><strong>Next best action:</strong> Confirm the elevator/loading window before anything else. It controls the whole move-day schedule.</p>
+      </section>
+
+      <section>
+        <h2>Timeline</h2>
+        <h3>T-2 days: Lock logistics</h3>
+        <ul>
+          <li>Confirm elevator reservation and building rules.</li>
+          <li>Secure parking or loading permit near both addresses.</li>
+          <li>Schedule utility and internet handoff.</li>
+        </ul>
+        <h3>T-1 day: Pack high-risk zones</h3>
+        <ul>
+          <li>Create first-night box with chargers, toiletries, meds, documents, and basic tools.</li>
+          <li>Handle fridge food: eat, donate, pack cooler, or discard.</li>
+          <li>Wrap fragile items and label them on three sides.</li>
+        </ul>
+        <h3>June 27: Move command window</h3>
+        <ul>
+          <li>Use truck window for couch, desk, book boxes, and bulky items first.</li>
+          <li>Run a room-by-room sweep before leaving old place.</li>
+          <li>Keep pet carrier and meds out of the loading flow.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Helpers</h2>
+        <ul>
+          <li>Jordan: truck loading, heavy items, and first delivery run.</li>
+          <li>Priya: fragile labels, box zones, and open-first checks.</li>
+          <li>Mateo: kitchen, plants, and light carry only.</li>
+          <li>Sam: meet Rafael, receive boxes, and check new-place access.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Risks</h2>
+        <ul>
+          <li>High: elevator/loading window controls the whole day.</li>
+          <li>High: truck return deadline creates a hard stop.</li>
+          <li>Medium: pet and fridge handling need a separate lane.</li>
+          <li>Medium: deposit proof and key return should be captured.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Draft Messages</h2>
+        <h3>Helpers</h3>
+        <p>Moving day plan: arrive at the old apartment by 8:15 Saturday. Elevator window is 9-noon, new loading dock is 1-4, and truck return is before 6. Jordan handles truck/heavy items, Priya labels, Mateo handles kitchen/plants, and Sam receives boxes at the new place.</p>
+        <h3>Landlord / Building Manager</h3>
+        <p>Hi, confirming our move for Saturday June 27. Could you please confirm elevator/loading access, parking guidance, and key return instructions?</p>
+      </section>
+    </main>
+  </body>
+</html>
